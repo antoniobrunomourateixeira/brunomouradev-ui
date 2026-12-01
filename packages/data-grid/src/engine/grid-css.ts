@@ -498,6 +498,9 @@ export const GRID_CSS: string = `
     padding: 0 6px;
     color: var(--_text);
   }
+  .pages .btn[aria-current='page'] {
+    color: var(--_primary-text);
+  }
   .sr-only {
     position: absolute;
     width: 1px;

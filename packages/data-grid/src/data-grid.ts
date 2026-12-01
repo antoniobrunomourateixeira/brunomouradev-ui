@@ -223,6 +223,7 @@ const DEFAULT_PAGING: Required<PagingOptions> = {
   pageIndex: 0,
   allowedPageSizes: [10, 20, 50, 100],
   showPageSizeSelector: true,
+  showAllOption: true,
   showInfo: true,
 };
 
@@ -2651,7 +2652,9 @@ export class BmDataGrid<T = any> extends LitElement {
               ${p.allowedPageSizes.indexOf(this._pageSize) < 0 && this._pageSize > 0
                 ? html`<option value=${String(this._pageSize)} selected>${this._pageSize}</option>`
                 : nothing}
-              <option value="0" ?selected=${this._pageSize === 0}>${msg.all}</option>
+              ${p.showAllOption || this._pageSize === 0
+                ? html`<option value="0" ?selected=${this._pageSize === 0}>${msg.all}</option>`
+                : nothing}
             </select>
           </label>`
         : nothing}

@@ -425,7 +425,7 @@ opcoes: DataGridOptions = { ...GRID_PADRAO, columns: [...], exportFileName: 'rel
 | `dataSource` | — | `T[]` | `[]` | Os dados. Array novo atualiza; alteração "por dentro" pede `refresh()` |
 | `columns` | — | `ColumnDef<T>[]` | gerado da 1ª linha | Definição das colunas (4.2) |
 | `keyExpr` | `key-expr` | `string` | o próprio objeto | Campo que identifica a linha (seleção, estado) |
-| `paging` | — | `PagingOptions` | `{ enabled: true, pageSize: 20 }` | `enabled`, `pageSize`, `pageIndex`, `allowedPageSizes`, `showPageSizeSelector`, `showInfo` |
+| `paging` | — | `PagingOptions` | `{ enabled: true, pageSize: 20 }` | `enabled`, `pageSize`, `pageIndex`, `allowedPageSizes`, `showPageSizeSelector`, `showAllOption` ("Todos" no seletor; padrão `true`), `showInfo` |
 | `selectionMode` | `selection-mode` | `'none' \| 'single' \| 'multiple'` | `none` | Seleção de linhas |
 | `showFilterRow` | `show-filter-row` | `boolean` | `false` | Linha de filtro com operadores (4.5.3) |
 | `showHeaderFilter` | `show-header-filter` | `boolean` | `false` | Funil no cabeçalho (lista de valores) |

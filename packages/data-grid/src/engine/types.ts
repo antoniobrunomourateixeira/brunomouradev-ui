@@ -226,6 +226,8 @@ export interface PagingOptions {
   /** Tamanhos oferecidos no seletor do pager. */
   allowedPageSizes?: number[];
   showPageSizeSelector?: boolean;
+  /** Mostra "Todos" no seletor de itens por página (padrão: true). */
+  showAllOption?: boolean;
   showInfo?: boolean;
 }
 
