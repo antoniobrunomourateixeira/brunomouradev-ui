@@ -249,6 +249,7 @@ bm-data-grid, bm-pivot-grid, bm-tree-list {
 | `--bm-color-text`, `--bm-color-text-muted` | texto e texto secundário |
 | `--bm-color-bg`, `--bm-color-bg-alt` | fundo e linhas alternadas |
 | `--bm-color-bg-header`, `--bm-color-header-text`, `--bm-header-font-weight` | cabeçalho e rodapé |
+| `--bm-color-header-accent` | destaque no cabeçalho: título no hover, seta de ordenação e funil ativo (padrão: `--bm-color-primary`; mude quando o cabeçalho tiver a cor primária) |
 | `--bm-color-bg-hover`, `--bm-color-bg-selected` | linha com o mouse e selecionada |
 | `--bm-color-border` | bordas |
 | `--bm-color-primary`, `--bm-color-primary-text`, `--bm-color-focus` | destaque, texto sobre o destaque, contorno de foco |

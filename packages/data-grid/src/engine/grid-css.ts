@@ -353,7 +353,7 @@ export const GRID_CSS: string = `
     cursor: pointer;
   }
   th.sortable:hover {
-    color: var(--_primary);
+    color: var(--bm-color-header-accent, var(--_primary));
   }
   .th-content {
     display: inline-flex;
@@ -367,7 +367,7 @@ export const GRID_CSS: string = `
   }
   .sort-icon {
     font-size: 10px;
-    color: var(--_primary);
+    color: var(--bm-color-header-accent, var(--_primary));
     flex: none;
   }
   .sort-index {
@@ -781,7 +781,7 @@ export const GRID_CSS: string = `
     background: var(--_bg-hover);
   }
   .hf-btn.active {
-    color: var(--_primary);
+    color: var(--bm-color-header-accent, var(--_primary));
   }
   .hf-btn:focus-visible {
     outline: 2px solid var(--_focus);
